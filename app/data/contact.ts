@@ -9,7 +9,7 @@ export interface SocialProfile {
 
 export const email = 'support@koveesoft.com'
 
-export const discord = { inviteUrl: 'https://discord.gg/dHQgY2dRK', path: siDiscord.path }
+export const discord = { inviteUrl: 'https://discord.gg/KWYfsyk8H8', path: siDiscord.path }
 
 // Simple Icons doesn't ship LinkedIn, so this is a hand-drawn "in" mark (evenodd cutouts in a rounded square).
 const linkedinPath = 'M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm2.5 7.5V18h3V9.5ZM8 5.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM11.5 9.5V18h3v-4.5c0-1.2.7-1.9 1.6-1.9s1.4.6 1.4 1.9V18h3v-5.2c0-2.4-1.3-3.5-3.2-3.5-1.3 0-2.2.6-2.8 1.4V9.5Z'
