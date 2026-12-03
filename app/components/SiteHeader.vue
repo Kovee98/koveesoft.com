@@ -6,6 +6,7 @@
     </NuxtLink>
     <nav class="site-nav" aria-label="Main">
       <NuxtLink to="/games">Games</NuxtLink>
+      <a href="/games#other">Other</a>
     </nav>
   </header>
 </template>
