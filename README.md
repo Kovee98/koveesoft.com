@@ -46,7 +46,7 @@ To roll back, use **Workers & Pages > koveesoft > Deployments** in Cloudflare, o
 ## Pages
 
 - `/`: a single-screen landing page (no scrolling on common phone, tablet, and desktop sizes) with one destination, **Games**.
-- `/games`: the game library. Each entry in the `games` list in [`app/pages/games.vue`](./app/pages/games.vue) is either a real title (name, tagline, genre, logo, and background color) or an empty "Coming soon" placeholder slot. Put game logos in `public/images/` as SVG so they stay sharp at any size (`paper-sudoku.svg` is a cleaned copy of the Paper layer from the Paper Sudoku store art, with text converted to paths). Add new routes to [`public/sitemap.xml`](./public/sitemap.xml).
+- `/games`: the game library. Set the title, tagline, genre, artwork, background color, and release status for each announced game in [`app/pages/games.vue`](./app/pages/games.vue). Entries without a title remain "Coming soon" placeholders. Put game artwork in [`public/images/`](./public/images/) as SVG so it stays sharp at any size. The Paper Sudoku and Paper Nonogram logos are exports of the Paper layer in their respective `Store/visual-assets.svg` files in PaperGames, with the clues converted to paths. Add new routes to [`public/sitemap.xml`](./public/sitemap.xml).
 
 - `/terms` and `/privacy`: the Terms of Service and Privacy Policy, covering this site and the self-hosted Postiz instance Koveesoft uses to publish to its own social accounts. Platform developer apps (TikTok, Meta, Google) link to these URLs, and TikTok requires them to be visible on the site without opening a menu, so keep the footer links. If the data the publishing tool stores or the platforms it connects to change, update both pages.
 

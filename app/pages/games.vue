@@ -2,7 +2,7 @@
 useSiteSeo({
   path: '/games',
   title: 'Games | Koveesoft',
-  description: 'Games from Koveesoft, an independent software studio, including Paper Sudoku: a sudoku you write in by hand, like paper. Follow along for release news.',
+  description: 'Explore Paper Sudoku and Paper Nonogram, two paper-inspired puzzle games from independent software studio Koveesoft.',
 })
 
 interface GameSlot {
@@ -10,8 +10,9 @@ interface GameSlot {
   title?: string
   tagline?: string
   genre?: string
-  logo?: string
+  artwork?: string
   color?: string
+  status: string
 }
 
 const games: GameSlot[] = [
@@ -20,11 +21,20 @@ const games: GameSlot[] = [
     title: 'Paper Sudoku',
     tagline: 'Write it in. Like paper.',
     genre: 'Puzzle',
-    logo: '/images/paper-sudoku.svg',
+    artwork: '/images/paper-sudoku.svg',
     color: '#4c679a',
+    status: 'Coming soon',
   },
-  { slot: '02' },
-  { slot: '03' },
+  {
+    slot: '02',
+    title: 'Paper Nonogram',
+    tagline: 'Shade the squares. Reveal the picture.',
+    genre: 'Puzzle',
+    artwork: '/images/paper-nonogram.svg',
+    color: '#3a6055',
+    status: 'In development',
+  },
+  { slot: '03', status: 'Title TBA' },
 ]
 </script>
 
@@ -42,17 +52,17 @@ const games: GameSlot[] = [
         <div
           class="slot-art"
           :style="game.color ? { '--slot-color': game.color } : undefined"
-          :aria-hidden="game.logo ? undefined : 'true'"
+          aria-hidden="true"
         >
-          <span class="slot-tag" aria-hidden="true">{{ game.genre ?? `Slot ${game.slot}` }}</span>
-          <img v-if="game.logo" class="slot-logo" :src="game.logo" :alt="`${game.title} logo`" width="360" height="360">
+          <span class="slot-tag">{{ game.genre ?? `Slot ${game.slot}` }}</span>
+          <img v-if="game.artwork" class="slot-image" :src="game.artwork" width="360" height="360" alt="">
           <span v-else class="slot-glyph">?</span>
-          <span class="slot-status" aria-hidden="true">Status // {{ game.title ? 'Coming soon' : 'TBA' }}</span>
+          <span class="slot-status">Status // {{ game.title ? game.status : 'TBA' }}</span>
         </div>
         <div class="slot-meta">
           <h2 v-if="game.title" class="slot-title">{{ game.title }}</h2>
           <p v-else class="slot-title">Coming soon</p>
-          <span class="slot-sub">{{ game.title ? 'Coming soon' : 'Title TBA' }}</span>
+          <span class="slot-sub">{{ game.status }}</span>
         </div>
         <p v-if="game.tagline" class="slot-tagline">{{ game.tagline }}</p>
       </li>

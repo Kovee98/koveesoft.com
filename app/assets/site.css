@@ -99,9 +99,9 @@ h1 { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; line
 .slot-status { bottom: 1.1rem; }
 .slot-filled .slot-art { background: radial-gradient(ellipse at 50% 45%, #ffffff2e, transparent 65%), var(--slot-color); }
 .slot-filled .slot-tag, .slot-filled .slot-status { color: #fff; opacity: .9; }
-.slot-logo { width: 58%; height: 58%; object-fit: contain; filter: drop-shadow(0 .6rem 1rem #0b152659); transition: transform .25s ease; }
-.slot-filled:hover .slot-logo { transform: rotate(-2deg) scale(1.03); }
-.slot-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem .5rem 0; }
+.slot-image { width: 58%; height: 58%; object-fit: contain; filter: drop-shadow(0 .6rem 1rem #0b152659); transition: transform .25s ease; }
+.slot-filled:hover .slot-image { transform: rotate(-2deg) scale(1.03); }
+.slot-meta { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .4rem 1rem; padding: 1rem .5rem 0; }
 .slot-tagline { margin-top: .25rem; padding: 0 .5rem; color: var(--muted); }
 .slot-title { font: 700 1.3rem/1.2 var(--display); letter-spacing: -.01em; }
 .slot-sub { color: var(--muted); font-size: .64rem; line-height: 1; }
@@ -158,5 +158,5 @@ a.contact-item:hover { color: var(--blue); text-decoration-color: currentColor; 
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
-  .slot-filled:hover, .slot-filled:hover .slot-logo { transform: none; }
+  .slot-filled:hover, .slot-filled:hover .slot-image { transform: none; }
 }

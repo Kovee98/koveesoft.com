@@ -2,9 +2,9 @@ name: Deploy to Cloudflare Workers
 
 # Deploys only when a GitHub Release is published or when run manually from main.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: read
