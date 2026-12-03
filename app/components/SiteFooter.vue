@@ -18,10 +18,10 @@ const year = new Date().getUTCFullYear()
         <svg class="stroke-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.5 5.5h17v13h-17zM4 6l8 6.5L20 6" /></svg>
         {{ email }}
       </a>
-      <span class="contact-item" title="Discord username">
+      <a class="contact-item" :href="discord.inviteUrl">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path :d="discord.path" /></svg>
-        <span class="sr-only">Discord username:</span> {{ discord.username }}
-      </span>
+        Join our Discord
+      </a>
     </div>
     <div class="footer-meta">
       <nav class="legal-links" aria-label="Legal">
