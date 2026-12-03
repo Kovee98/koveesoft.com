@@ -20,7 +20,7 @@ const year = new Date().getUTCFullYear()
       </a>
       <a class="contact-item" :href="discord.inviteUrl">
         <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path :d="discord.path" /></svg>
-        Join our Discord
+        Join the Discord
       </a>
     </div>
     <div class="footer-meta">

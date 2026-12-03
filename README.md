@@ -55,7 +55,7 @@ Nuxt is configured to emit `games.html` (not `games/index.html`), so Cloudflare 
 ## Brand and social links
 
 - Update public profile URLs in [`app/data/contact.ts`](./app/data/contact.ts). They render as icon links in the footer of every page (with `rel="me"` and accessible names) and in the home page's Organization structured data as `sameAs`. Use visitor-facing profile pages, not admin links.
-- The footer shows the support email and a **Join our Discord** link next to the social icons. Set `discord.inviteUrl` in [`app/data/contact.ts`](./app/data/contact.ts) to a public server invite, ideally one that never expires.
+- The footer shows the support email and a **Join the Discord** link next to the social icons. Set `discord.inviteUrl` in [`app/data/contact.ts`](./app/data/contact.ts) to a public server invite, ideally one that never expires.
 - Platform icons come from [Simple Icons](https://simpleicons.org/) (CC0). Simple Icons doesn't include LinkedIn, so that one is a hand-drawn path in `contact.ts`.
 - The master logo is the Inkscape file [`logo.svg`](./logo.svg). It isn't served because it contains hidden reference images. After editing it, regenerate every logo asset from Git Bash (needs Inkscape, ImageMagick 7, and `npm ci`):
 
