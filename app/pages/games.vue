@@ -57,7 +57,7 @@ const sections: Section[] = [
       {
         slot: '01',
         title: 'BlueTube',
-        tagline: 'An ad-free, unofficial YouTube client for Roku.',
+        tagline: 'A privacy-focused YouTube client for Roku.',
         genre: 'Roku app',
         artwork: '/images/bluetube.svg',
         color: '#173f66',
