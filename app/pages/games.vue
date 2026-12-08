@@ -13,6 +13,7 @@ interface Slot {
   artwork?: string
   color?: string
   status: string
+  store?: { label: string; url: string }
 }
 
 interface Section {
@@ -61,7 +62,11 @@ const sections: Section[] = [
         genre: 'Roku app',
         artwork: '/images/bluetube.svg',
         color: '#173f66',
-        status: 'Coming soon',
+        status: 'Available now',
+        store: {
+          label: 'Get it on Roku',
+          url: 'https://channelstore.roku.com/details/a9af41503e70bfe1ad7d52c665be8a5c:95d72a8846be19ff0a89a54a58823944/bluetube',
+        },
       },
     ],
   },
@@ -103,6 +108,13 @@ const sections: Section[] = [
             <span class="slot-sub">{{ item.status }}</span>
           </div>
           <p v-if="item.tagline" class="slot-tagline">{{ item.tagline }}</p>
+          <a
+            v-if="item.store"
+            class="cta slot-cta"
+            :href="item.store.url"
+            target="_blank"
+            rel="noopener"
+          >{{ item.store.label }} <span aria-hidden="true">&rarr;</span><span class="sr-only"> (opens in a new tab)</span></a>
         </li>
       </ul>
     </section>

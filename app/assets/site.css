@@ -105,6 +105,7 @@ h1 { font-family: var(--display); font-weight: 800; letter-spacing: -.03em; line
 .slot-tagline { margin-top: .25rem; padding: 0 .5rem; color: var(--muted); }
 .slot-title { font: 700 1.3rem/1.2 var(--display); letter-spacing: -.01em; }
 .slot-sub { color: var(--muted); font-size: .64rem; line-height: 1; }
+.slot-cta { margin: 1rem .5rem 0; padding: .8rem 1.2rem; font-size: .7rem; }
 .slot-filled .slot-sub { color: var(--blue); }
 
 /* Footer */
