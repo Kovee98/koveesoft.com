@@ -41,7 +41,7 @@ const sections: Section[] = [
       {
         slot: '02',
         title: 'Paper Nonogram',
-        tagline: 'Shade the squares. Reveal the picture.',
+        tagline: 'Follow the clues. Fill the grid.',
         genre: 'Puzzle',
         artwork: '/images/paper-nonogram.svg',
         color: '#3a6055',
